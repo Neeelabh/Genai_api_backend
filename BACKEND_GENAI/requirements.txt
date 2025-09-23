@@ -1,0 +1,8 @@
+fastapi 
+openai 
+sqlalchemy 
+pydantic 
+python-jose 
+requests 
+psycopg2-binary 
+python-dotenv
